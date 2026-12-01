@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>De'Andre's Day — School Week</title>
+<meta name="description" content="De'Andre's School Week schedule, checklists, learning tracker and Send-to-Dad summary. God first, always.">
+<meta name="theme-color" content="#16264d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="De'Andre's Day">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f4f6fb;color:#16264d;line-height:1.45}
+header{background:#16264d;color:#fff;padding:18px 16px 14px;text-align:center}
+header h1{margin:6px 0 2px;font-size:30px}header p{margin:4px 0;color:#ffd94d}
+.hero-img{width:150px;height:150px;border-radius:50%;border:4px solid #f5b301;background:#fff;object-fit:cover}
+.wrap{max-width:860px;margin:0 auto;padding:12px 12px 60px}
+.card{background:#fff;border:2px solid #16264d;border-radius:14px;padding:14px;margin:14px 0;box-shadow:0 2px 0 #16264d}
+.card h2{margin:0 0 8px;font-size:22px}.card h3{margin:12px 0 6px;font-size:18px}
+.gold{background:#fff7d6;border-color:#b98a00}.navy{background:#16264d;color:#fff}.navy h2{color:#ffd94d}
+.bigbtn{display:block;width:100%;padding:16px;border-radius:12px;border:3px solid #16264d;background:#f5b301;color:#16264d;font-size:20px;font-weight:800;cursor:pointer;margin:10px 0}
+.bigbtn.green{background:#2e9e4f;color:#fff}.bigbtn.navy{background:#16264d;color:#fff}
+.btn{padding:10px 14px;border-radius:10px;border:2px solid #16264d;background:#fff;color:#16264d;font-weight:700;cursor:pointer;margin:4px 4px 4px 0}
+.btn.done{background:#2e9e4f;color:#fff;border-color:#2e9e4f}
+.chk{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:#f4f6fb;border:2px solid #16264d;border-radius:12px;padding:12px;margin:8px 0;cursor:pointer;font-size:16px;color:#16264d}
+.chk .box{flex:0 0 28px;height:28px;border:3px solid #16264d;border-radius:8px;background:#fff;text-align:center;line-height:24px;font-weight:900;font-size:18px}
+.chk.on{background:#e2f5e6}.chk.on .box{background:#2e9e4f;color:#fff;border-color:#2e9e4f}
+.chk .tm{display:block;font-size:13px;color:#2e7d32;font-weight:700}
+input[type=text],input[type=number],textarea,select{width:100%;padding:11px;border:2px solid #16264d;border-radius:10px;font-size:16px;margin:6px 0;background:#fff;color:#16264d}
+textarea{min-height:70px}
+details{border:2px solid #16264d;border-radius:12px;background:#fff;margin:10px 0;padding:10px}summary{cursor:pointer;font-weight:800;font-size:17px}
+.pill{display:inline-block;background:#16264d;color:#fff;border-radius:999px;padding:4px 12px;margin:3px;font-size:14px}
+.pill.on{background:#2e9e4f}.chip{display:inline-block;border:2px solid #16264d;border-radius:999px;padding:8px 14px;margin:4px;font-weight:700;cursor:pointer;background:#fff}.chip.on{background:#f5b301}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.stat{background:#f4f6fb;border:2px solid #16264d;border-radius:12px;padding:10px;text-align:center}.stat b{display:block;font-size:26px}.stat span{font-size:13px;font-weight:700}
+.tool{border:2px solid #16264d;border-radius:12px;padding:10px;margin:8px 0;background:#fff}.tool .row{display:flex;gap:8px;align-items:center}.tool input[type=number]{width:90px;flex:0 0 90px}
+.bar{height:22px;background:#2e9e4f;border-radius:6px;margin:4px 0;color:#fff;font-size:13px;line-height:22px;padding-left:8px}
+.muted{color:#5a6b8a;font-size:14px}.center{text-align:center}.warn{background:#fff3cd;border:2px solid #b98a00;border-radius:12px;padding:12px;margin:10px 0}
+.logline{border-bottom:1px solid #dfe5ef;padding:6px 0;font-size:15px}.hidden{display:none}
+footer{text-align:center;color:#5a6b8a;padding:20px;font-size:14px}
+@media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr)}header h1{font-size:25px}}
+</style>
+</head>
+<body>
+<header>
+<img class="hero-img" src="icon.svg" alt="Cartoon De'Andre in his navy Wawona Lancers baseball jersey number 7">
+<h1>De'Andre's School Week</h1>
+<p><b>God first, always.</b> Wawona K-8 &middot; Grades 7&ndash;8 &middot; Wawona Lancers #7 &#9878;</p>
+<p id="clock" style="color:#fff">Loading Fresno time&hellip;</p>
+</header>
+<div class="wrap">
+
+<section class="card gold" id="install-top">
+<h2>&#128241; Add to Home Screen &mdash; Save as App</h2>
+<p><b>How to get this app: You do NOT download anything.</b> Open this link in Chrome on your Android phone, tap the big button below that says Add to Home Screen, tap Add. That's it &mdash; an icon appears on your home screen, and it opens like an app. No Play Store, no file to download, no big storage. When Dad updates it, your same icon just opens the new version.</p>
+<button class="bigbtn" id="installBtnTop" onclick="doInstall()">&#11088; ADD TO HOME SCREEN &mdash; SAVE AS APP</button>
+<p id="installMsg" class="center"><b>Tap the button above.</b> If Chrome asks, tap <b>Add</b> (or <b>Install</b>). Your De'Andre's Day icon lands on your home screen and opens full-screen, like a real app &mdash; not a browser tab.</p>
+<div id="installSteps" class="warn hidden">
+<b>If the button did not pop up the install box, do this:</b>
+<ol><li>Open this page in <b>Chrome</b> on your Android phone (not inside another app).</li><li>Tap the <b>three dots &#8942;</b> in the top-right corner of Chrome.</li><li>Tap <b>Add to Home screen</b> (or <b>Install app</b>).</li><li>Tap <b>Add</b> / <b>Install</b>. Done &mdash; the icon is on your home screen.</li></ol>
+<p class="muted">No Play Store. No APK file. Nothing to download. The same icon always opens the newest version Dad publishes.</p>
+</div>
+</section>
+
+<section class="card" id="dashboard">
+<h2>&#128202; My App Dashboard &mdash; Tests, Scores &amp; Progress</h2>
+<p id="todayLine" class="muted"></p>
+<p id="nowBlock"></p>
+<p><b>Today's Focus &mdash; Who I'm Becoming:</b><br><span id="focusLine">God first. I am becoming a young man of character &mdash; accountable, disciplined, respectful, honest, and hardworking.</span></p>
+<div class="grid">
+<div class="stat"><b id="stTests">0</b><span>TESTS TAKEN</span></div>
+<div class="stat"><b id="stAvg">&mdash;</b><span>AVERAGE SCORE</span></div>
+<div class="stat"><b id="stBest">&mdash;</b><span>BEST SCORE</span></div>
+<div class="stat"><b id="stPages">0</b><span>READING PAGES</span></div>
+<div class="stat"><b id="stSteps">0</b><span>STEPS DONE</span></div>
+<div class="stat"><b id="stChecks">0</b><span>CHECKS DONE TODAY</span></div>
+<div class="stat"><b id="stTools">0</b><span>LEARNING TOOLS DONE</span></div>
+<div class="stat"><b id="stMins">0</b><span>LEARNING MINUTES</span></div>
+</div>
+<h3>Score chart &mdash; each bar is one finished test</h3>
+<div id="chart"><p class="muted">No tests yet. Take your first test in the Test Center below and your chart appears here.</p></div>
+</section>
+
+<section class="card" id="godfirst">
+<h2>&#128591; God First &mdash; The Very First Thing, Before Anything Else</h2>
+<p>Before hygiene, before breakfast, before TV, before your phone for anything else. Sit up, open the <b>YouVersion Bible App on YOUR phone</b>, and do these four steps in order. Each one gets its own check-off with the Fresno time. This block only counts as complete when all four are checked.</p>
+<p><b>Today's verse &mdash; Psalm 118:24:</b><br><i>&ldquo;This is the day the Lord has made; let us rejoice and be glad in it.&rdquo;</i></p>
+<p><b>Verse to remember all week &mdash; Joshua 1:9:</b><br><i>&ldquo;Be strong and courageous&hellip; for the Lord your God will be with you wherever you go.&rdquo;</i></p>
+<div id="godList"></div>
+<label><b>&#9997;&#65039; My one line of gratitude today</b><input type="text" id="gratitude" placeholder="I am thankful for&hellip;" onchange="saveField('gratitude',this.value)"></label>
+<label><b>&#128293; My YouVersion streak &mdash; exactly as MY app shows it today (days)</b><input type="number" id="streak" min="0" placeholder="0" onchange="saveField('streak',this.value)"></label>
+<button class="btn" onclick="saveStreak()">SAVE MY STREAK &mdash; WITH TIMESTAMP</button>
+<p id="godCount" class="muted">God First: 0 of 4 done &mdash; start with the Verse, before anything else.</p>
+</section>
+
+<section class="card" id="hygiene">
+<h2>&#129776; First Thing Every Morning &mdash; Hygiene &amp; Room Ready</h2>
+<p>This is the <b>first job of the day</b> &mdash; before TV, before your phone, before breakfast fun, before anything. You do not step out of your room for the day until the room part is done. <b>Weekdays (Mon&ndash;Fri): DONE by 9:00 AM.</b> Weekends: you may stay in bed until 10:00 AM if you're actually resting &mdash; but if you get up earlier for anything, hygiene, dressed and room ready comes FIRST.</p>
+<h3>&#128716; Part 1 &mdash; In Your Room (before you step out)</h3>
+<div id="roomList"></div>
+<h3>&#128705; Part 2 &mdash; Bathroom + Get Ready for the Day</h3>
+<div id="bathList"></div>
+<p id="hygCount" class="muted">Morning progress: 0 of 11 done &mdash; start with your bed.</p>
+</section>
+
+<section class="card" id="wawona">
+<h2>&#127979; Wawona School Day &mdash; The Real Bell Times</h2>
+<p>Official times from the <b>Wawona K-8 Parent Handbook 2026&ndash;2027</b> (wawona.fresnounified.org) for <b>Grades 7&ndash;8</b>. Only what's in the handbook is written here &mdash; nothing guessed.</p>
+<p><b>&#127836; BREAKFAST &mdash; GRADES 7/8:</b> 8:00 &ndash; 8:15 AM</p>
+<p><b>&#128276; SCHOOL STARTS:</b> 8:16 AM. <b>Tardy after 8:35 AM</b> &mdash; be in the door before that, every day.</p>
+<p><b>&#127937; DISMISSAL &mdash; GRADES 7/8:</b> 2:47 PM</p>
+<p><b>&#128222; SCHOOL OFFICE:</b> (559) 248-7310 &mdash; call to confirm bells, dismissal, or anything about the school day.</p>
+<label><b>&#127836; My lunch: ___ to ___ &mdash; Dad to confirm from De'Andre's class schedule / school office</b><input type="text" id="lunch" placeholder="e.g. 11:30 AM to 12:00 PM" onchange="saveField('lunch',this.value)"></label>
+<p class="muted">The handbook does not list a lunch bell time, so this page does not guess one.</p>
+<div class="warn"><b>&#9888;&#65039; Dad &mdash; please check this: the times don't match yet.</b><br>Dad, you told us school 8:00 AM &ndash; 12:45 PM with pickup around 3:02 PM. The Wawona handbook says the Grades 7&ndash;8 day is 8:16 AM &ndash; 2:47 PM &mdash; those do not match. The rest of this School Week plan still runs on your 8:00 AM &ndash; 12:45 PM / ~3:02 PM pickup times. Please confirm De'Andre's grade and his actual dismissal and lunch times (class schedule or the school office, (559) 248-7310) before relying on either set.</p></div>
+<h3>&#127769; Bedtime Rules &mdash; Know Your Night</h3>
+<p><b>&#127890; SCHOOL NIGHTS (Sun&ndash;Thu): 8:00 PM</b> &mdash; lights out. Phone down at 8:00 PM too.</p>
+<p><b>&#127881; FRI + SAT NIGHTS (school weeks only): 10:30 PM</b> &mdash; family time, a movie with family, cards, or healthy chill &mdash; no device. Phone still goes down at 8:00 PM.</p>
+<p><b>&#127796; NO-SCHOOL WEEKDAYS + HOLIDAYS + BREAKS: 9:00 PM</b> &mdash; a no-school weekday is never a 10:30 night.</p>
+<p>Wind-down starts 30 minutes before bedtime: pajamas on &middot; brush your teeth &middot; lay out tomorrow's clothes &middot; quick prayer, thank God for today.</p>
+<h3>&#128241; Your school-day phone times</h3>
+<p><b>&#9989; PHONE ON &mdash; DEVICE TIME: 6:00 PM &ndash; 8:00 PM</b> on school days. On weekends and school holidays: <b>10 AM&ndash;1 PM and 6&ndash;8 PM</b>.</p>
+<p><b>&#128683; PHONE DOWN:</b> before school + at school (phone away 8:00 AM &ndash; 12:45 PM) &middot; bus ride &rarr; pickup ~3:02 PM (phone stays in your backpack) &middot; 3:02 &ndash; 6:00 PM (snack, homework first, house mission, outside at 4 PM) &middot; after 8:00 PM (phone down for the night).</p>
+<p>&#127783;&#65039; Outside rule still applies on school days: outside at 4 PM, the first full hour (4:00&ndash;5:00) is required. After 5:00 it's your choice &mdash; come inside, or stay out a little longer. Be in by 6:00 for Show Dad.</p>
+</section>
+
+<section class="card" id="dayplan">
+<h2>&#127890; A Normal School Day &mdash; Mon to Fri</h2>
+<p>Same routine every school day. School 8:00 AM &ndash; 12:45 PM, bus home, Dad picks you up around 3:02 PM. Tap a time block to open just that step, then check things off as you finish &mdash; every check-off stamps the Fresno time.</p>
+<p><b>&#9878; Baseball practice switch RIGHT NOW: OFF</b> &mdash; practice is OFF, only Dad flips it back on. Your 4 PM outside hour is your home training: tee swings, throwing, and your workout in the backyard.</p>
+<div id="planList"></div>
+<h3>Weekends during school weeks &#129474;&#128761;&#128095;</h3>
+<p>School is Mon&ndash;Fri &mdash; but Saturday and Sunday have a plan too, every week. Weekends use the Break Week phone times (10 AM&ndash;1 PM + 6&ndash;8 PM) and the same outside rule.</p>
+<details><summary>&#129474;&#128761; Saturday = Game Day</summary><p>Game day! Morning God First + hygiene, then your game / training, outside time, house mission, and Show Dad at 6 PM. Phone 10 AM&ndash;1 PM and 6&ndash;8 PM. Bedtime 10:30 PM Saturday night (school week).</p><div id="satList"></div></details>
+<details><summary>&#128591;&#127782;&#65039; Sunday = Reset &amp; Recharge</summary><p>Reset day: God First, rest, get the week ready &mdash; room, clothes, backpack, and your Learn About Me question. Phone 10 AM&ndash;1 PM and 6&ndash;8 PM. Bedtime 8:00 PM Sunday night (school tomorrow).</p><div id="sunList"></div></details>
+</section>
+
+<section class="card" id="housemission">
+<h2>&#128064; House Mission &mdash; Step 5: Look Around, Help &amp; Add to the List</h2>
+<p>First, the four main jobs &mdash; exactly as they are, every day:</p>
+<div id="houseList"></div>
+<p><b>Then Step 5 &mdash; Add to the List. This one's yours, every day:</b> after the four jobs, slow down and really look. <i>&ldquo;Look around your room and the house. What is one thing that is NOT on the list, that you can pick up, fix, or help with?&rdquo;</i> You spotted it &middot; you offered to do it &middot; you did it &mdash; that's a responsible teen.</p>
+<label>Which day?
+<select id="addDay"><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></label>
+<label>Step 1 &mdash; My suggestion: what I would ADD to the list (not on the list, in my own words)<input type="text" id="addSuggest" placeholder="I noticed&hellip;"></label>
+<button class="btn" onclick="addToList()">&#10133; ADD THIS TO MY LIST</button>
+<h3>&#128203; My List &mdash; Built By Me, Day By Day</h3>
+<div id="myList"><p class="muted">Nothing added yet &mdash; today's suggestion will be the first brick.</p></div>
+<label>Step 3 &mdash; What I did about it (fill this in after you do it)<input type="text" id="addDid" placeholder="What I did&hellip;"></label>
+<button class="btn green" onclick="didMyList()">&#10003; I DID IT &mdash; CHECK IT OFF WITH MY FINISH TIME</button>
+</section>
+
+<section class="card" id="interests">
+<h2>&#11088; Interest-First &mdash; What Do YOU Want To Learn?</h2>
+<p>Start here, before the list. <b>Duolingo is #1 every day</b> &mdash; you use it most, so it stays at the top. Then you hop through the other apps in short turns (see Today's Rotation below) so you taste all of them, not just one. Tap what you are into &mdash; the page builds your next steps off your picks, stamps when you picked and finished them, and puts them in your Send-to-Dad summary.</p>
+<h3>Tap your interests:</h3>
+<div id="interestChips"></div>
+<p>&hellip;or type any other interest of yours</p>
+<input type="text" id="customInterest" placeholder="Type your interest&hellip;">
+<button class="btn" onclick="addInterest()">ADD MY INTEREST +</button>
+<div id="interestPlan"><p class="muted">No picks yet &mdash; tap an interest above and your personal next-steps plan appears here.</p></div>
+<h3>&#128260; Today's Learning Rotation &mdash; Short Hops, Every App Gets A Turn</h3>
+<p>You don't do all 29 tools in one day. Duolingo is daily. The rest rotate by weekday in short hops.</p>
+<p id="rotation"></p>
+<p class="muted">Mon: Khan &middot; TypingClub &middot; Bible App &middot; Lichess &middot; Music Lab &middot; Tue: Scratch &middot; Code.org &middot; Canva &middot; Arts &amp; Culture &middot; BibleProject &middot; Wed: Tinkercad &middot; Photopea &middot; BandLab &middot; Smarter Every Day &middot; Libby &middot; Thu: CapCut &middot; Mark Rober &middot; Two Cents &middot; Odyssey &middot; Torchlighters &middot; Fri: Khan &middot; Scratch &middot; Canva &middot; Antonelli &middot; Keys for Kids &middot; Sat/Sun: Your interest picks first + any 3 tools you loved this week.</p>
+</section>
+
+<section class="card" id="tools">
+<h2>&#127891; Learning Tools Tracker &mdash; Every Tool, Nothing Dropped</h2>
+<p><b>&#11088; #1 EVERY DAY &mdash; DUOLINGO FIRST.</b> For each tool: 1) Tap Open, 2) Type your minutes, 3) Tap Done &mdash; it stamps the Fresno time, saves it to your Finished Log, and counts into your analytics.</p>
+<div id="toolList"></div>
+</section>
+
+<section class="card" id="tests">
+<h2>&#129504; Test Center &mdash; Take a Test</h2>
+<p>Pick a test, answer all 5, tap Finish. Your score saves instantly to Score History and the chart.</p>
+<div id="testTabs"></div>
+<div id="testBox"></div>
+</section>
+
+<section class="card" id="reading">
+<h2>&#128214; Reading Log &mdash; Pages, Photos &amp; Quiz</h2>
+<p>Log every reading session here. Pages you log count into Reading Pages on your dashboard automatically.</p>
+<label>Book title<input type="text" id="bookTitle" placeholder="What are you reading?" onchange="saveField('bookTitle',this.value)"></label>
+<label>Start page<input type="number" id="pageStart" min="0" placeholder="1" onchange="saveField('pageStart',this.value)"></label>
+<label>End page<input type="number" id="pageEnd" min="0" placeholder="20" onchange="saveField('pageEnd',this.value)"></label>
+<label>Minutes read<input type="number" id="readMins" min="0" placeholder="30" onchange="saveField('readMins',this.value)"></label>
+<label>What stuck with you from today's reading (one line is enough)<textarea id="readStuck" placeholder="What stuck with you?" onchange="saveField('readStuck',this.value)"></textarea></label>
+<button class="btn green" onclick="logReading()">&#10003; LOG MY READING &mdash; WITH TIMESTAMP</button>
+<p class="muted">Your reading quiz: after you finish a book section, ask ChatGPT (in your De'Andre's Day Project, with Dad) for 5 short questions about it &mdash; your score out of 5 saves with its timestamp in the Test Center.</p>
+</section>
+
+<section class="card" id="showlearned">
+<h2>&#127775; Show What You Learned &mdash; Tell Dad What Stuck With You</h2>
+<p>This is for you, not a check on you. No long test, no grades &mdash; just one short question in your own words after you finish, so you can feel proud of what actually stuck, and Dad can see it from your words.</p>
+<h3>&#128214; After Bible Time &mdash; God First</h3>
+<p>&ldquo;What did today's verse mean to you, in your own words?&rdquo;</p>
+<textarea id="swlBible" placeholder="My answer &mdash; in my own words" onchange="saveField('swlBible',this.value)"></textarea>
+<button class="btn" onclick="saveShow('swlBible','After Bible time')">&#10003; SAVE &mdash; I'M PROUD OF THIS</button>
+<h3>&#128218; After Reading</h3>
+<textarea id="swlRead" placeholder="Tell Dad what stuck with you from today's reading" onchange="saveField('swlRead',this.value)"></textarea>
+<button class="btn" onclick="saveShow('swlRead','After reading')">&#10003; SAVE &mdash; I'M PROUD OF THIS</button>
+<h3>&#127891; After Learning Apps</h3>
+<p>&ldquo;What did you learn today?&rdquo;</p>
+<label>Which app / tool was it?
+<select id="swlApp"><option>Duolingo</option><option>YouVersion Bible App</option><option>Khan Academy</option><option>TypingClub</option><option>Scratch</option><option>Code.org</option><option>Tinkercad</option><option>Photopea</option><option>Lichess</option><option>Google Arts &amp; Culture</option><option>Libby</option><option>Chrome Music Lab</option><option>Canva</option><option>BandLab</option><option>CapCut</option><option>ChatGPT</option><option>Watch &amp; Listen video</option><option>My interest pick</option></select></label>
+<textarea id="swlLearn" placeholder="My answer &mdash; in my own words" onchange="saveField('swlLearn',this.value)"></textarea>
+<button class="btn" onclick="saveShow('swlLearn','After learning apps')">&#10003; SAVE &mdash; I'M PROUD OF THIS</button>
+<p class="muted">&#128150; Short and honest beats long and rushed &mdash; every time.</p>
+</section>
+
+<section class="card" id="learnme">
+<h2>&#129517; Learn About Me &mdash; with ChatGPT</h2>
+<p>This is <b>not a list to rush through and not a test</b> &mdash; no grades, no pressure. It's a calm way to learn yourself and build focus, God first. One question at a time, in order. The next question stays locked until you finish the one in front of you. For each one: 1) Ask (copy the question and ask it in ChatGPT, in your De'Andre's Day Project, with Dad), 2) Answer in your own words, 3) Pause &mdash; stop, breathe, pray, write it down, 4) One takeaway + one focus for tomorrow. Everything stamps its Fresno time and goes into your Send-to-Dad summary.</p>
+<p><b>&#127919; My Focus Line &mdash; Who I'm Becoming:</b> <span id="focusLine2">God first. I am becoming a young man of character &mdash; accountable, disciplined, respectful, honest, and hardworking.</span></p>
+<div id="lamList"></div>
+<h3>&#127919; My Direction &mdash; Who I'm Becoming, Then Where I'm Going</h3>
+<label>&#128170; 3 things I'm good at (gifts from God)<input type="text" id="dirGood1" placeholder="1" onchange="saveField('dirGood1',this.value)"><input type="text" id="dirGood2" placeholder="2" onchange="saveField('dirGood2',this.value)"><input type="text" id="dirGood3" placeholder="3" onchange="saveField('dirGood3',this.value)"></label>
+<label>&#128270; 3 things I want to try<input type="text" id="dirTry1" placeholder="1" onchange="saveField('dirTry1',this.value)"><input type="text" id="dirTry2" placeholder="2" onchange="saveField('dirTry2',this.value)"><input type="text" id="dirTry3" placeholder="3" onchange="saveField('dirTry3',this.value)"></label>
+<label>&#128099; 1 small next step for THIS week<input type="text" id="dirStep" placeholder="Small and daily" onchange="saveField('dirStep',this.value)"></label>
+<label>&#127775; What I might want to do in the future<input type="text" id="dirFuture" placeholder="Play ball, build things, make music that honors God&hellip;" onchange="saveField('dirFuture',this.value)"></label>
+<button class="btn" onclick="saveDirection()">&#10003; SAVE MY DIRECTION &mdash; WITH TIMESTAMP</button>
+</section>
+
+<section class="card" id="family">
+<h2>&#128222; Family Check &mdash; Call Your People, Twice a Week</h2>
+<p>Family is part of the plan, not an afterthought. <b>Twice a week</b> you call <b>Mom</b> and <b>Grandma Sean</b> &mdash; plus any other family Dad names. A real call: ask how they are, listen, tell them one good thing from your week.</p>
+<div id="familyList"></div>
+<label>&#10133; Other family Dad names &mdash; name Dad gave me<input type="text" id="famOtherName" placeholder="Name"></label>
+<button class="btn" onclick="addFamily()">ADD THIS FAMILY CALL +</button>
+<p class="muted">Their numbers are in your phone &mdash; tap to call from your contacts. No number is written on this page.</p>
+</section>
+
+<section class="card" id="strikes">
+<h2>&#9878; Three Strikes &mdash; Your Accountability Board</h2>
+<p>Every area starts the week clean. When something is missed, <b>Dad taps &ldquo;+ Add a strike (Dad)&rdquo;</b> in that area. Three strikes in one area = you're out in that area for the week. Three clean days in a row in that area clears one strike. Dad reviews the whole board at the 6 PM Show Dad check-in.</p>
+<div id="strikeList"></div>
+<button class="btn" onclick="clearStrikes()">START A FRESH WEEK &mdash; CLEAR ALL STRIKES (DAD ONLY)</button>
+</section>
+
+<section class="card" id="senddad">
+<h2>&#128228; Daily Update &mdash; Send It To Dad</h2>
+<p>When you finish for the day, build your report. It pulls together your check-offs, reading, test scores, interests, Learn About Me answers and your Finished Log. Nothing sends by itself &mdash; you build it, then copy it or text it to Dad at 6 PM.</p>
+<button class="bigbtn green" onclick="buildReport()">BUILD TODAY'S REPORT</button>
+<button class="btn" onclick="copyReport()">&#128203; COPY REPORT</button>
+<button class="btn" onclick="downloadReport()">&#11015; DOWNLOAD REPORT</button>
+<textarea id="reportOut" readonly placeholder="Your report will appear here&hellip;"></textarea>
+<h3>&#9989; Finished Log &mdash; Everything With Its Time</h3>
+<p class="muted">Every check-off lands here with its Fresno time, until you send it to Dad.</p>
+<div id="finishLog"><p class="muted">Nothing finished yet today &mdash; your timestamped finishes will show here.</p></div>
+<button class="btn" onclick="buildReport()">BUILD SEND-TO-DAD SUMMARY</button>
+</section>
+
+<section class="card" id="makeyours">
+<h2>&#9997;&#65039; Make It Yours &mdash; Your Page, Your Add-Ons</h2>
+<p>Your choice, your words: add your own mission, activity or pick. Dad can add more selections later.</p>
+<label>For which part?
+<select id="customSection"><option>God First</option><option>Morning</option><option>School Week</option><option>House Mission</option><option>Learning apps</option><option>Tests &amp; quizzes</option><option>Family time</option><option>Learn About Me</option><option>Interests</option></select></label>
+<input type="text" id="customText" placeholder="Add your own&hellip;">
+<button class="btn" onclick="addCustom()">ADD MINE +</button>
+<div id="customList"></div>
+</section>
+
+<section class="card" id="quotes">
+<h2>&#128293; Words That Build You Up</h2>
+<p>&ldquo;Success is not an accident, success is actually a choice.&rdquo; &mdash; Stephen Curry</p>
+<p>&ldquo;Rest at the end, not in the middle.&rdquo; &mdash; Kobe Bryant</p>
+<p>&ldquo;I can accept failure. Everyone fails at something. But I can't accept not trying.&rdquo; &mdash; Michael Jordan</p>
+<p>&ldquo;Hard work beats talent when talent fails to work hard.&rdquo; &mdash; Kevin Durant</p>
+<p>&ldquo;Engineering doesn't happen on a piece of paper. You have to build with your own hands.&rdquo; &mdash; Mark Rober</p>
+</section>
+
+<section class="card" id="alarms">
+<h2>&#9200; Set These Alarms on Your Android</h2>
+<p>Your school-week alarms are the main set now. Weekends use the weekend/holiday times (10 AM&ndash;1 PM + 6&ndash;8 PM). Bedtimes always follow the Bedtime Rules: school nights 8:00 PM &middot; Fri/Sat nights in school weeks 10:30 PM &middot; no-school days 9:00 PM.</p>
+<pre id="alarmText" style="white-space:pre-wrap;font-family:inherit">DE'ANDRE'S SCHOOL WEEK ALARMS (Mon-Fri)
+Morning - Wake Up / God First / Get Ready (Dad sets the time)
+8:16 AM - Phone OFF / DOWN - School Starts
+2:47 PM - Dismissal - Phone Back
+3:30 PM - Homework First
+4:00 PM - Outside Hour
+5:00 PM - House Mission
+6:00 PM - Show Dad + Mini-Build (device time)
+7:30 PM - Wind-Down Starts
+8:00 PM - Phone Down + Bedtime (school nights)</pre>
+<button class="btn" onclick="copyAlarms()">COPY THE SCHOOL-WEEK ALARM LIST</button>
+</section>
+
+<section class="card gold" id="help">
+<h2>&#128241; Put De'Andre's Day on Your Phone (Android) &mdash; Help</h2>
+<p><b>How to get this app: You do NOT download anything.</b> Open this link in Chrome on your Android phone, tap the big button below that says Add to Home Screen, tap Add. That's it &mdash; an icon appears on your home screen, and it opens like an app. No Play Store, no file to download, no big storage. When Dad updates it, your same icon just opens the new version.</p>
+<button class="bigbtn" onclick="doInstall()">&#11088; ADD TO HOME SCREEN &mdash; SAVE AS APP</button>
+<p id="installMsg2" class="center">Tap the button. If Chrome asks, tap <b>Add</b> (or <b>Install</b>).</p>
+<div class="warn"><b>Exact steps, if the button doesn't pop up the install box:</b><ol><li>Open this page in <b>Chrome</b> on your Android phone.</li><li>Tap the <b>three dots &#8942;</b> in the top-right corner of Chrome.</li><li>Tap <b>Add to Home screen</b> (or <b>Install app</b>).</li><li>Tap <b>Add</b> / <b>Install</b>.</li></ol></div>
+<p><b>Already added it?</b> When Dad updates the app, your same home-screen icon just opens the new version &mdash; no need to re-add it. Tap below to load the newest version right now:</p>
+<button class="btn" onclick="location.reload()">CHECK FOR THE NEWEST VERSION</button>
+<p class="muted">This app is called <b>De'Andre's Day</b>. It opens full-screen, like a real app &mdash; not a browser tab. Your check-offs, scores and answers save on this phone and are still here tomorrow.</p>
+</section>
+
+</div>
+<footer>Made with pride by Dad for De'Andre &mdash; Wawona #7 &#9878; &middot; God first, always &#128591;<br>School Week &mdash; your normal week &middot; Fresno, CA &middot; America/Los_Angeles</footer>
+<script>
+var KEY='deandres-day-v1';
+var S={};
+function def(){return{checks:{},log:[],mins:{},toolsDone:{},scores:[],pages:0,interests:[],lam:{},direction:{},family:{},strikes:{},houseList:[],custom:[],fields:{},reading:[],shows:{}}} 
+try{S=JSON.parse(localStorage.getItem(KEY))||def()}catch(e){S=def()}
+S.checks=S.checks||{};S.log=S.log||[];S.mins=S.mins||{};S.toolsDone=S.toolsDone||{};S.scores=S.scores||[];S.interests=S.interests||[];S.lam=S.lam||{};S.family=S.family||{};S.strikes=S.strikes||{};S.houseList=S.houseList||[];S.custom=S.custom||[];S.fields=S.fields||{};S.reading=S.reading||[];S.shows=S.shows||{};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){} syncCloud();}
+function syncCloud(){try{if(window.fetch){fetch('/.netlify/functions/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({key:'deandre',state:S})}).catch(function(){})}}catch(e){}}
+function todayKey(){return new Date().toLocaleDateString('en-CA',{timeZone:'America/Los_Angeles'})}
+function fmtTime(d){return new Date(d).toLocaleTimeString('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'2-digit'})}
+function fmtDate(d){return new Date(d).toLocaleDateString('en-US',{timeZone:'America/Los_Angeles',weekday:'long',month:'long',day:'numeric',year:'numeric'})}
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function logDone(label){S.log.unshift({label:label,ts:Date.now()});if(S.log.length>200)S.log.length=200;}
+function toggle(id,label){if(S.checks[id]){delete S.checks[id]}else{S.checks[id]={ts:Date.now(),label:label};logDone(label)}save();renderAll();}
+function chkBtn(id,label){var c=S.checks[id];return '<button class="chk'+(c?' on':'')+'" onclick="toggle(\''+id+'\',\''+label.replace(/'/g,"\\'")+ '\')"><span class="box">'+(c?'&#10003;':'')+'</span><span>'+esc(label)+(c?'<span class="tm">&#10003; Done '+fmtTime(c.ts)+' Fresno</span>':'')+'</span></button>'}
+var GOD=[['god1','1. Verse read \u2014 I opened MY YouVersion app and read the Verse of the Day, twice, slowly.'],['god2','2. Plan day done \u2014 I finished today\u2019s day of my teen Bible plan in the app.'],['god3','3. Prayer done \u2014 I prayed out loud or quietly: thanked God, and talked to Him about today and who I\u2019m becoming.'],['god4','4. Gratitude written \u2014 I wrote my one line of gratitude in the box below.']];
+var ROOM=[['r1','Make your bed \u2014 neat and fixed, pillow in place.'],['r2','Pick up ALL trash \u2014 floor, bed, desk, everywhere. Trash goes in the trash, not a corner.'],['r3','Sort every piece of clothing \u2014 clean clothes go in the closet / drawers, dirty clothes go in the basket.'],['r4','Fold anything that needs folding \u2014 don\u2019t just stuff it in.'],['r5','Closet fixed & managed \u2014 clothes hanging / folded straight, closet floor clear, doors can close right.'],['r6','Everything straightened + floor swept \u2014 stuff in its place, floor swept clean, room looks ready.']];
+var BATH=[['b1','Brush your teeth \u2014 full 2 minutes, every morning.'],['b2','Wash your face \u2014 and wash up so you\u2019re clean and fresh.'],['b3','Clean, presentable clothes on \u2014 not yesterday\u2019s clothes. You look nice and ready for the day.'],['b4','Mirror check \u2014 look at yourself: clean, dressed, presentable? That\u2019s a young man ready for his day.'],['b5','God first \u2014 quick prayer / thank God before the day starts.']];
+var HOUSE=[['h1','Wash the dishes'],['h2','Clean the bathtub and bathroom'],['h3','Take out ALL the trash'],['h4','Sweep the floors']];
+var PLAN=[['Morning \u00b7 Before the bus','God first, get ready \u00b7 NO PHONE',[['m1','God First: verse + plan + prayer + gratitude'],['m2','Hygiene & room ready \u2014 all 11 steps'],['m3','Breakfast'],['m4','Backpack ready + phone away']]],['8:00 AM \u2013 12:45 PM \u00b7 School','PHONE AWAY \u00b7 SCHOOL',[['s1','Breakfast 8:00\u20138:15 AM (if eating at school)'],['s2','In the door before 8:35 AM \u2014 tardy after 8:35'],['s3','School 8:16 AM \u2013 2:47 PM \u2014 phone away all day'],['s4','Lunch \u2014 write-in time confirmed by Dad']]],['12:45 PM \u2013 ~3:02 PM \u00b7 Bus ride home','PHONE IN BACKPACK \u00b7 BUS',[['bus1','Bus home \u2014 phone stays in your backpack'],['bus2','Dad picks you up around 3:02 PM']]],['3:02 \u2013 3:30 PM \u00b7 Land at home','PHONE DOWN \u00b7 HOME RESET',[['l1','Shoes off, wash hands'],['l2','Snack + water'],['l3','Tell Dad about your day']]],['3:30 \u2013 4:00 PM \u00b7 Homework first','PHONE DOWN \u00b7 HOMEWORK FIRST',[['hw1','Homework first \u2014 before anything fun'],['hw2','Pack finished homework in your backpack']]],['4:00 \u2013 5:00 PM \u00b7 Outside Block (4 PM)','PHONE DOWN \u00b7 OUTSIDE',[['o1','Outside hour \u2014 first full hour required'],['o2','Baseball training: tee swings + throwing + workout'],['o3','Check in with Dad']]],['5:00 \u2013 6:00 PM \u00b7 House mission','PHONE DOWN \u00b7 HOUSE MISSION',[['hm1','House Mission: dishes, bathroom, trash, floors'],['hm2','Add to the List \u2014 one thing you spotted yourself'],['hm3','Reset: room + bag ready for tomorrow']]],['6:00 \u2013 8:00 PM \u00b7 Show Dad + mini-build','DEVICE TIME \u00b7 EVENING',[['e1','6:00 \u2014 Show Dad: homework done + house mission check'],['e2','6:15 \u2014 Log it: reading log (title + pages) + one line on your Builder Board'],['e3','6:30 \u2013 7:30 \u2014 Mini-build of the day: pick ONE \u2014 Scratch, Canva, BandLab, Lichess or Tinkercad'],['e4','Watch & Listen pick \u2014 one pick (BibleProject, Impact, Antonelli, or Odyssey)'],['e5','7:30 \u2013 8:00 \u2014 Earned free time. You earned it.'],['e6','7:30 \u2014 Wind-down starts: pajamas, brush teeth, prayer, backpack ready'],['e7','8:00 \u2014 Phone down AND BEDTIME \u2014 lights out. School-night rule: bedtime 8:00 PM.']]]];
+var SAT=[['sat1','Game Day \u2014 God First + hygiene first'],['sat2','Game / training \u2014 give it everything'],['sat3','Outside time + house mission'],['sat4','Show Dad at 6 PM']];
+var SUN=[['sun1','Reset day \u2014 God First + hygiene'],['sun2','Room, clothes & backpack ready for the week'],['sun3','Learn About Me question + reading'],['sun4','Show Dad at 6 PM']];
+var TOOLS=[['\uD83C\uDF0E','Duolingo','Daily language practice \u2014 streak + minutes saved here',25,'https://www.duolingo.com'],['\uD83D\uDCD6','YouVersion Bible App','Verse of the Day + teen plan + streak',20,'https://www.bible.com/app'],['\uD83E\uDDE0','Khan Academy','Math, science & brain skills',25,'https://www.khanacademy.org'],['\u2328\uFE0F','TypingClub','Typing speed \u2014 best with a real keyboard',25,'https://www.typingclub.com'],['\uD83C\uDFAE','Scratch','Build your playable game',45,'https://scratch.mit.edu'],['\uD83D\uDCBB','Code.org','Coding puzzles & courses',25,'https://code.org'],['\uD83E\uDDCA','Tinkercad','3D models you design',30,'https://www.tinkercad.com'],['\uD83D\uDD8C\uFE0F','Photopea','Photo & design editor in browser',30,'https://www.photopea.com'],['\u265F\uFE0F','Lichess','Chess puzzles & games',20,'https://lichess.org'],['\uD83C\uDFDB\uFE0F','Google Arts & Culture','Museum field trips from your phone',20,'https://artsandculture.google.com'],['\uD83D\uDCDA','Libby','Free ebooks & audiobooks with library card',30,'https://libbyapp.com'],['\uD83C\uDFB9','Chrome Music Lab','Rhythms & melodies in browser',20,'https://musiclab.chromeexperiments.com'],['\uD83C\uDFA8','Canva','Business logo, clothing line, baseball card & builds',45,'https://www.canva.com'],['\uD83C\uDFA7','BandLab','Make your beat \u2014 drums, bass, melody',45,'https://www.bandlab.com'],['\uD83C\uDFAC','CapCut','Edit your baseball highlight video',30,'https://www.capcut.com'],['\uD83D\uDCD6','Reading Log \u2014 30 min','Log start/end pages + quiz below on this page',30,'#reading'],['\uD83C\uDF99\uFE0F','Talk to ChatGPT','Voice helper + starter prompts on this page',15,'https://chat.openai.com'],['\uD83D\uDD2D','Interest Explorer','Turn curiosity into a ChatGPT mission',15,'https://chat.openai.com'],['\u270D\uFE0F','Learn About Me / Know Yourself','Your own learning + Know Yourself on this page',15,'#learnme'],['\uD83D\uDE4F','BibleProject','Watch & Listen \u2014 faith videos',15,'https://bibleproject.com'],['\uD83D\uDCAA','Impact Video Ministries','Watch & Listen \u2014 faith + character',15,'https://www.youtube.com/@ImpactVideoMinistries'],['\u26BE','Antonelli Baseball','Watch & Listen \u2014 baseball skill lessons',15,'https://www.youtube.com/@AntonelliBaseball'],['\uD83C\uDFC6','Dude Perfect','Watch & Listen \u2014 clean sports fun (earned free time)',15,'https://www.youtube.com/@DudePerfect'],['\uD83D\uDE80','Mark Rober','Watch & Listen \u2014 science + building',15,'https://www.youtube.com/@MarkRober'],['\uD83D\uDD2C','Smarter Every Day','Watch & Listen \u2014 science + faith',15,'https://www.youtube.com/@smartereveryday'],['\uD83D\uDCB0','Two Cents (PBS)','Watch & Listen \u2014 money smarts',15,'https://www.youtube.com/@TwoCentsPBS'],['\uD83C\uDFA7','Adventures in Odyssey','Listen \u2014 Christian audio drama',25,'https://www.adventuresinodyssey.com'],['\uD83D\uDD25','The Torchlighters','Heroes of the faith',25,'https://www.torchlighters.org'],['\uD83D\uDCFB','Keys for Kids Radio \u2014 Odyssey','Free daily Odyssey episodes',25,'https://www.keysforkids.org']];
+var INTERESTS=['\u26BE Baseball','\uD83C\uDFA4 Singing / Writing Music','\uD83E\uDD38 Gymnastics','\uD83D\uDE80 Space & Rockets','\uD83D\uDE97 Cars & Engines','\uD83C\uDFA8 Drawing & Design','\uD83D\uDCA1 Starting a Business','\uD83C\uDF73 Cooking','\uD83C\uDFD7\uFE0F Building & Inventions','\uD83D\uDCD6 Bible Heroes'];
+var ROT={'Mon':'Duolingo \u00b7 Khan \u00b7 TypingClub \u00b7 Bible App \u00b7 Lichess \u00b7 Music Lab','Tue':'Duolingo \u00b7 Scratch \u00b7 Code.org \u00b7 Canva \u00b7 Arts & Culture \u00b7 BibleProject','Wed':'Duolingo \u00b7 Tinkercad \u00b7 Photopea \u00b7 BandLab \u00b7 Smarter Every Day \u00b7 Libby','Thu':'Duolingo \u00b7 CapCut \u00b7 Mark Rober \u00b7 Two Cents \u00b7 Odyssey \u00b7 Torchlighters','Fri':'Duolingo \u00b7 Khan \u00b7 Scratch \u00b7 Canva \u00b7 Antonelli \u00b7 Keys for Kids','Sat':'Duolingo \u00b7 Your interest picks first + any 3 tools you loved this week','Sun':'Duolingo \u00b7 Your interest picks first + any 3 tools you loved this week'};
+var QUIZ={'Bible Memory':[{q:'Joshua 1:9 \u2014 \u201CBe strong and ___.\u201D',o:['scared','courageous','quiet','fast'],a:1},{q:'God First in the morning means we start with\u2026',o:['Games first','Scrolling','Prayer + Bible verse','TV'],a:2},{q:'In the Reset hour, gratitude means\u2026',o:['Listing 3 things you\u2019re thankful for','Buying something','Skipping prayer','Staying on your phone'],a:0},{q:'The Verse of the Day habit is\u2026',o:['Read it once a month','Read it, say it in your own words, live it','Only look at the picture','Skip it if busy'],a:1},{q:'When ChatGPT or a video says something that feels off, you\u2026',o:['Keep watching','Hide it','Close it and tell Dad','Share it'],a:2}],'Brain & Money':[{q:'You get $10. You save $4 and spend $6. How much did you save?',o:['$6','$4','$10','$0'],a:1},{q:'What does a budget help you do?',o:['Spend faster','Lose money','Plan what your money is for','Hide money'],a:2},{q:'If you save $5 every week, how much in 4 weeks?',o:['$9','$15','$20','$25'],a:2},{q:'Which is the smartest first step with gift money?',o:['Spend it all at once','Save some first, then choose','Lend it all away','Hide it and forget it'],a:1},{q:'What is interest on savings?',o:['Money the bank pays you for saving','A fee for breathing','The price of a toy','Money you owe friends'],a:0}],'Baseball Smarts':[{q:'How many strikes is a strikeout?',o:['2','3','4','1'],a:1},{q:'How many outs are in a full inning (both teams)?',o:['3','6','9','2'],a:1},{q:'What should you do first when a ground ball comes to you?',o:['Close your eyes','Get your glove down and watch it in','Run away','Throw before you catch it'],a:1},{q:'Why do players take practice swings?',o:['To look cool','To warm up and find their timing','To tire themselves out','To scare the pitcher'],a:1},{q:'A good teammate does what when a teammate makes an error?',o:['Laughs at them','Picks them up and keeps playing hard','Quits the game','Blames the coach'],a:1}]};
+var LAM=[['What did I enjoy most today \u2014 and why?','Think about your whole day \u2014 and look deeper than the activity: what does that moment show about the person you are becoming?'],['What was hard today \u2014 and what did I do about it?','This is the accountability question. Hard is training: being corrected, a job done right when you wanted to rush, or owning a mistake.'],['What am I good at that I want to get better at?','Start with character gifts from God \u2014 honesty, kindness, working hard without being asked, staying calm \u2014 then skills like baseball, music, or building.'],['What distracts me \u2014 and what helps me stay on it?','Discipline starts with honesty: name what really pulls you off track. Then name what helps you stay on it.'],['Who do I want to be this week?','THE main question \u2014 not what you want to DO, but who you want to BE. The young man and Christian man you are becoming.']];
+var STRIKE_AREAS=[['Morning Hygiene & Room Ready','Strike if: not done by 9 AM weekdays (10 AM weekends if you stayed in bed), or you left your room before it was done.'],['House Mission Done Right','Strike if: dishes, bathtub / bathroom, trashes or sweeping are skipped, rushed, or Dad has to send you back.'],['Phone Rules','Strike if: phone outside device time, phone not down at 1 PM / 8 PM, or sneaking extra screen time.'],['Outside Hour & Check-Ins','Strike if: you cut the required first outside hour short, leave the approved area, or miss a check-in.'],['Reading, Homework & Logs','Strike if: reading / homework is skipped, or your Reading Log / Builder Board isn\u2019t filled in for Show Dad.'],['Respect, Listening & Attitude','Strike if: not listening the first time, arguing a correction, or a bad attitude at home.'],['Family Calls','Strike if: a twice-a-week call to Mom or Grandma Sean (or other family Dad names) is missed by the end of the week.']];
+var FAM=[['mom','Mom \u2014 Christine Bastido'],['grandma','Grandma \u2014 Sean Johns']];
+var curTest='Bible Memory';var curAnswers={};
+function saveField(k,v){S.fields[k]=v;save();}
+function restoreFields(){var ids=['gratitude','streak','lunch','bookTitle','pageStart','pageEnd','readMins','readStuck','swlBible','swlRead','swlApp','swlLearn','dirGood1','dirGood2','dirGood3','dirTry1','dirTry2','dirTry3','dirStep','dirFuture'];ids.forEach(function(id){var el=$(id);if(el&&S.fields[id]!=null)el.value=S.fields[id];});}
+function saveStreak(){saveField('streak',($('streak')||{}).value||'');logDone('YouVersion streak saved: '+($('streak').value||'0')+' days');save();renderAll();alert('Streak saved with timestamp.');}
+function renderChecks(el,items){var h='';items.forEach(function(it){h+=chkBtn(it[0],it[1])});$(el).innerHTML=h;}
+function renderPlan(){var h='';PLAN.forEach(function(b,i){h+='<details'+(i===7?' open':'')+'><summary>'+esc(b[0])+' \u00b7 '+esc(b[1])+'</summary>';b[2].forEach(function(it){h+=chkBtn(it[0],it[1])});h+='</details>'});$('planList').innerHTML=h;renderChecks('satList',SAT);renderChecks('sunList',SUN);}
+function renderHouse(){renderChecks('houseList',HOUSE);var h='';if(!S.houseList.length)h='<p class="muted">Nothing added yet \u2014 today\u2019s suggestion will be the first brick.</p>';S.houseList.forEach(function(it,ix){h+='<div class="logline"><b>'+esc(it.day)+' \u2014 '+esc(it.text)+'</b>'+(it.did?'<br>Did: '+esc(it.did):'')+(it.ts?'<br><span class="muted">'+(it.done?'\u2713 Done ':'Added ')+fmtTime(it.ts)+' Fresno</span>':'')+'</div>'});$('myList').innerHTML=h;}
+function addToList(){var t=($('addSuggest').value||'').trim();if(!t){alert('Type your suggestion first.');return}S.houseList.push({day:$('addDay').value,text:t,did:'',ts:Date.now(),done:false});$('addSuggest').value='';save();renderHouse();}
+function didMyList(){var d=($('addDid').value||'').trim();if(!S.houseList.length){alert('Add a suggestion to your list first.');return}if(!d){alert('Write what you did first.');return}var it=S.houseList[S.houseList.length-1];it.did=d;it.done=true;it.ts=Date.now();logDone('Add to the List: '+it.text+' \u2014 '+d);$('addDid').value='';save();renderHouse();renderAll();}
+function renderTools(){var h='';TOOLS.forEach(function(t,i){var done=S.toolsDone[t[1]];h+='<div class="tool"><b>'+t[0]+' '+esc(t[1])+'</b><br><span class="muted">'+esc(t[2])+'</span><div class="row"><a class="btn" href="'+t[4]+'" target="_blank" rel="noopener">OPEN \u2192</a><input type="number" id="min'+i+'" value="'+t[3]+'" min="0" aria-label="Minutes for '+esc(t[1])+'"><button class="btn'+(done?' done':'')+'" onclick="doneTool('+i+')">\u2713 DONE</button>'+(done?'<span class="muted">Done '+fmtTime(done.ts)+' \u00b7 '+done.mins+' min</span>':'')+'</div></div>'});$('toolList').innerHTML=h;}
+function doneTool(i){var t=TOOLS[i];var m=parseInt(($('min'+i)||{}).value||t[3],10)||0;S.toolsDone[t[1]]={ts:Date.now(),mins:m};S.mins[t[1]]=(S.mins[t[1]]||0)+m;logDone(t[1]+' \u2014 '+m+' min');save();renderTools();renderDash();renderLog();}
+function renderInterests(){var h='';INTERESTS.forEach(function(x){var on=S.interests.indexOf(x)>=0;h+='<span class="chip'+(on?' on':'')+'" onclick="toggleInterest(\''+x.replace(/'/g,"\\'")+'\')">'+esc(x)+'</span>'});$('interestChips').innerHTML=h;var p='';if(S.interests.length){p='<p><b>Your picks:</b> '+S.interests.map(esc).join(' \u00b7 ')+'</p><p><b>Your next steps:</b></p><ul>';S.interests.forEach(function(x){p+='<li><b>'+esc(x)+':</b> 15 minutes today \u2014 learn one new thing, then tell Dad what stuck with you in Show What You Learned.</li>'});p+='</ul>'}else{p='<p class="muted">No picks yet \u2014 tap an interest above and your personal next-steps plan appears here.</p>'}if($('interestPlan'))$('interestPlan').innerHTML=p;}
+function toggleInterest(x){var i=S.interests.indexOf(x);if(i>=0)S.interests.splice(i,1);else{S.interests.push(x);logDone('Interest picked: '+x)}save();renderInterests();}
+function addInterest(){var v=($('customInterest').value||'').trim();if(!v)return;if(S.interests.indexOf(v)<0){S.interests.push(v);logDone('Interest picked: '+v)}$('customInterest').value='';save();renderInterests();}
+function renderTests(){var h='';Object.keys(QUIZ).forEach(function(k){h+='<button class="btn'+(k===curTest?' done':'')+'" onclick="pickTest(\''+k+'\')">'+esc(k)+'</button>'});$('testTabs').innerHTML=h;var qs=QUIZ[curTest];var b='<p><b>'+esc(curTest)+' \u2014 5 questions</b></p>';qs.forEach(function(q,qi){b+='<p><b>'+(qi+1)+'. '+esc(q.q)+'</b></p>';q.o.forEach(function(o,oi){var sel=curAnswers[qi]===oi;b+='<button class="btn'+(sel?' done':'')+'" onclick="ansQ('+qi+','+oi+')">'+esc(o)+'</button>'});});b+='<br><button class="bigbtn green" onclick="finishTest()">\u2713 FINISH TEST \u2014 SAVE MY SCORE</button>';$('testBox').innerHTML=b;}
+function pickTest(k){curTest=k;curAnswers={};renderTests();}
+function ansQ(qi,oi){curAnswers[qi]=oi;renderTests();}
+function finishTest(){var qs=QUIZ[curTest];if(Object.keys(curAnswers).length<5){alert('Answer all 5 questions first.');return}var sc=0;qs.forEach(function(q,i){if(curAnswers[i]===q.a)sc++});S.scores.push({test:curTest,score:sc,total:5,ts:Date.now()});logDone('Test: '+curTest+' \u2014 '+sc+'/5');curAnswers={};save();renderTests();renderDash();renderLog();alert('Score saved: '+sc+' out of 5 on '+curTest+'!');}
+function logReading(){var t=($('bookTitle').value||'').trim();var s=parseInt(($('pageStart').value||'0'),10)||0;var e=parseInt(($('pageEnd').value||'0'),10)||0;var pages=Math.max(0,e-s);var mins=parseInt(($('readMins').value||'0'),10)||0;if(!t){alert('Type your book title first.');return}S.pages=(S.pages||0)+pages;S.reading.unshift({title:t,start:s,end:e,pages:pages,mins:mins,ts:Date.now()});logDone('Reading: '+t+' \u2014 '+pages+' pages');saveField('bookTitle',t);save();renderDash();renderLog();alert('Reading logged: '+pages+' pages.');}
+function saveShow(id,label){var v=($(id)||{}).value||'';if(!v.trim()){alert('Write your answer first.');return}S.shows[id]=v;logDone('Show What You Learned ('+label+')');save();renderLog();alert('Saved \u2014 proud of this one.');}
+function renderLAM(){var h='';LAM.forEach(function(q,i){var done=S.lam['q'+i]&&S.lam['q'+i].saved;var unlocked=i===0||(S.lam['q'+(i-1)]&&S.lam['q'+(i-1)].saved);h+='<div class="card" style="margin:10px 0"><h3>Question '+(i+1)+' of 5 \u2014 '+esc(q[0])+'</h3><p class="muted">'+esc(q[1])+'</p>';if(!unlocked){h+='<p><b>\uD83D\uDD12 Locked \u2014 finish Question '+i+' fully (answer + pause + takeaway + focus) and this opens.</b></p>'}else{h+='<button class="btn" onclick="askLAM('+i+')">\uD83E\uDD16 COPY QUESTION + ASK IN CHATGPT \u2192</button><label>\u270D\uFE0F My answer \u2014 in my own words<textarea id="lamA'+i+'">'+esc((S.lam['q'+i]||{}).answer||'')+'</textarea></label><button class="btn" onclick="pauseLAM('+i+')">I paused, breathed, prayed &amp; wrote it down \u2713</button> <span id="lamP'+i+'">'+((S.lam['q'+i]||{}).paused?'\u2713 Paused':'')+'</span><label>\u2B50 ONE takeaway about who I\u2019m becoming<input type="text" id="lamT'+i+'" value="'+esc((S.lam['q'+i]||{}).takeaway||'')+'"></label><label>\uD83C\uDFAF ONE small focus for tomorrow<input type="text" id="lamF'+i+'" value="'+esc((S.lam['q'+i]||{}).focus||'')+'"></label><button class="btn green" onclick="saveLAM('+i+')">\u2713 '+(i===4?'SAVE \u2014 FINISH ALL 5 QUESTIONS':'SAVE THIS ONE \u2014 UNLOCK THE NEXT QUESTION')+'</button>'+(done?'<p class="muted">\u2713 Saved '+fmtTime(S.lam['q'+i].ts)+' Fresno</p>':'')}h+='</div>'});$('lamList').innerHTML=h;}
+function askLAM(i){var q=LAM[i][0];try{navigator.clipboard.writeText(q)}catch(e){}window.open('https://chat.openai.com','_blank');alert('Question copied. In ChatGPT, pick your De\u2019Andre\u2019s Day Project and paste it (or say it in voice mode).');}
+function pauseLAM(i){S.lam['q'+i]=S.lam['q'+i]||{};S.lam['q'+i].paused=true;save();renderLAM();}
+function saveLAM(i){var a=($('lamA'+i)||{}).value||'';var t=($('lamT'+i)||{}).value||'';var f=($('lamF'+i)||{}).value||'';if(!a.trim()||!t.trim()||!f.trim()){alert('Fill in your answer, one takeaway, and one focus for tomorrow first.');return}S.lam['q'+i]={answer:a,takeaway:t,focus:f,paused:true,saved:true,ts:Date.now()};if(f)$('focusLine').textContent=f;if($('focusLine2'))$('focusLine2').textContent=f;logDone('Learn About Me Q'+(i+1)+': '+LAM[i][0]);save();renderLAM();renderLog();}
+function saveDirection(){saveField('dirGood1',($('dirGood1')||{}).value||'');saveField('dirGood2',($('dirGood2')||{}).value||'');saveField('dirGood3',($('dirGood3')||{}).value||'');saveField('dirTry1',($('dirTry1')||{}).value||'');saveField('dirTry2',($('dirTry2')||{}).value||'');saveField('dirTry3',($('dirTry3')||{}).value||'');saveField('dirStep',($('dirStep')||{}).value||'');saveField('dirFuture',($('dirFuture')||{}).value||'');logDone('My Direction saved');save();renderLog();alert('Direction saved with timestamp.');}
+function renderFamily(){var h='';FAM.forEach(function(f){h+='<h3>\u2764\uFE0F Call '+esc(f[1])+'</h3><p>Target: 2 calls this week.</p>';[1,2].forEach(function(n){var k=f[0]+n;var c=S.family[k];h+='<button class="btn'+(c&&c.done?' done':'')+'" onclick="famCall(\''+k+'\')">\u2713 Call '+n+' \u2014 done</button> <select onchange="famDay(\''+k+'\',this.value)"><option value="">Pick a day\u2026</option>'+['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'].map(function(d){return '<option'+((c&&c.day===d)?' selected':'')+'>'+d+'</option>'}).join('')+'</select>'+(c&&c.done?' <span class="muted">Done '+fmtTime(c.ts)+'</span>':'')+'<br>'});});h+='<h3>\u2795 Other Family Dad Names</h3><div id="famOther"></div>';$('familyList').innerHTML=h;var o='';Object.keys(S.family).forEach(function(k){if(k.indexOf('other')===0){var c=S.family[k];o+='<div class="logline">'+esc(c.name)+' \u2014 '+(c.done?'\u2713 Called '+fmtTime(c.ts):'not yet')+'</div>'}});var fo=$('famOther');if(fo)fo.innerHTML=o||'<p class="muted">None added yet.</p>';}
+function famCall(k){S.family[k]=S.family[k]||{};if(S.family[k].done){delete S.family[k].done}else{S.family[k].done=true;S.family[k].ts=Date.now();logDone('Family call done: '+k)}save();renderFamily();renderLog();}
+function famDay(k,v){S.family[k]=S.family[k]||{};S.family[k].day=v;save();}
+function addFamily(){var n=($('famOtherName').value||'').trim();if(!n){alert('Type the name Dad gave you first.');return}var k='other'+Date.now();S.family[k]={name:n,done:false};$('famOtherName').value='';save();renderFamily();}
+function renderStrikes(){var h='';var total=0;STRIKE_AREAS.forEach(function(a,i){var n=S.strikes[i]||0;total+=n;h+='<div class="tool"><b>'+(i+1)+'. '+esc(a[0])+'</b><br><span class="muted">'+esc(a[1])+'</span><br><span class="pill'+(n===0?' on':'')+'">'+(n===0?'Clean \u2713':n+' strike'+(n>1?'s':''))+'</span> <span class="muted">'+[1,2,3].map(function(x){return x<=n?'\u25CF':'\u25CB'}).join(' ')+'</span><br><button class="btn" onclick="addStrike('+i+')">+ Add a strike (Dad)</button><button class="btn" onclick="undoStrike('+i+')">\u21A9 Undo last strike</button></div>'});$('strikeList').innerHTML='<p><b>'+(total===0?'Board is clean \u2713 \u2014 0 strikes this week. Keep it that way, young king. Show Dad this board at 6 PM.':total+' strike(s) this week.')+'</b></p>'+h;}
+function addStrike(i){S.strikes[i]=Math.min(3,(S.strikes[i]||0)+1);save();renderStrikes();}
+function undoStrike(i){S.strikes[i]=Math.max(0,(S.strikes[i]||0)-1);save();renderStrikes();}
+function clearStrikes(){if(!confirm('Dad only: clear all strikes and start a fresh week?'))return;S.strikes={};save();renderStrikes();}
+function addCustom(){var sec=$('customSection').value;var t=($('customText').value||'').trim();if(!t)return;S.custom.push({sec:sec,text:t,ts:Date.now()});$('customText').value='';save();renderCustom();}
+function renderCustom(){var h='';if(!S.custom.length)h='<p class="muted">Nothing added yet.</p>';S.custom.forEach(function(c){h+='<div class="logline"><b>'+esc(c.sec)+':</b> '+esc(c.text)+' <span class="muted">\u2014 '+fmtTime(c.ts)+'</span></div>'});$('customList').innerHTML=h;}
+function renderLog(){var h='';if(!S.log.length)h='<p class="muted">Nothing finished yet today \u2014 your timestamped finishes will show here.</p>';S.log.slice(0,60).forEach(function(l){h+='<div class="logline">\u2705 '+esc(l.label)+' <span class="muted">\u2014 Done '+fmtTime(l.ts)+' Fresno</span></div>'});$('finishLog').innerHTML=h;}
+function buildReport(){var d=new Date();var checksToday=Object.keys(S.checks).filter(function(k){return S.checks[k].ts> Date.now()-86400000}).length;var lines=[];lines.push("DE'ANDRE'S DAILY UPDATE \u2014 "+fmtDate(d));lines.push('');lines.push('\u2705 Checks done today: '+checksToday);lines.push('\uD83D\uDCD6 Reading pages total: '+(S.pages||0));lines.push('\uD83C\uDF93 Tests taken: '+S.scores.length+(S.scores.length?' \u2014 best '+Math.max.apply(null,S.scores.map(function(s){return s.score})):'' )+'/5');lines.push('\u23F1 Learning minutes: '+Object.keys(S.mins).reduce(function(a,k){return a+S.mins[k]},0));lines.push('\u2B50 Interests: '+(S.interests.join(', ')||'none yet'));lines.push('');lines.push('--- Finished today ---');S.log.slice(0,40).forEach(function(l){lines.push('\u2022 '+l.label+' \u2014 '+fmtTime(l.ts))});lines.push('');lines.push('--- Learn About Me ---');for(var i=0;i<5;i++){var q=S.lam['q'+i];if(q&&q.saved){lines.push('Q'+(i+1)+': '+q.answer+' | Takeaway: '+q.takeaway+' | Focus: '+q.focus)}}lines.push('');lines.push('God first, always. \u2014 De\u2019Andre, Wawona #7');$('reportOut').value=lines.join('\n');return lines.join('\n');}
+function copyReport(){var t=buildReport();try{navigator.clipboard.writeText(t);alert('Report copied. Paste it in a message to Dad.')}catch(e){alert('Copy did not work \u2014 select the text and copy it by hand.');}}
+function downloadReport(){var t=buildReport();var b=new Blob([t],{type:'text/plain'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='deandres-day-'+todayKey()+'.txt';a.click();}
+function copyAlarms(){var t=$('alarmText').textContent;try{navigator.clipboard.writeText(t);alert('Alarm list copied.')}catch(e){}}
+function renderDash(){var sc=S.scores;var avg=sc.length?(sc.reduce(function(a,s){return a+s.score},0)/sc.length).toFixed(1):'\u2014';var best=sc.length?Math.max.apply(null,sc.map(function(s){return s.score}))+'/5':'\u2014';$('stTests').textContent=sc.length;$('stAvg').textContent=avg;$('stBest').textContent=best;$('stPages').textContent=S.pages||0;$('stSteps').textContent=Object.keys(S.checks).length;$('stChecks').textContent=Object.keys(S.checks).filter(function(k){return S.checks[k].ts>Date.now()-86400000}).length;$('stTools').textContent=Object.keys(S.toolsDone).length;$('stMins').textContent=Object.keys(S.mins).reduce(function(a,k){return a+S.mins[k]},0);var ch='';if(!sc.length)ch='<p class="muted">No tests yet. Take your first test in the Test Center below and your chart appears here.</p>';sc.forEach(function(s){var w=Math.round(s.score/5*100);ch+='<div>'+esc(s.test)+' \u2014 '+s.score+'/5 \u00b7 '+fmtDate(s.ts)+'</div><div class="bar" style="width:'+w+'%">'+s.score+'/5</div>'});$('chart').innerHTML=ch;var day=new Date().toLocaleDateString('en-US',{timeZone:'America/Los_Angeles',weekday:'long'});var rot=ROT[day]||ROT['Mon'];var r=$('rotation');if(r)r.innerHTML='<b>'+day+'\u2019s rotation:</b> '+esc(rot);}
+function tick(){var now=new Date();var t=now.toLocaleTimeString('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'2-digit'});var d=now.toLocaleDateString('en-US',{timeZone:'America/Los_Angeles',weekday:'long',month:'long',day:'numeric',year:'numeric'});$('clock').textContent=t+' \u00b7 Fresno, CA \u00b7 '+d;$('todayLine').textContent='\uD83D\uDCC5 '+d+' \u2014 live Fresno time. School Week is your normal week.';var h=now.toLocaleString('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',hour12:false});h=parseInt(h,10);var blk=h<8?'Morning \u2014 God first, get ready':h<13?'School \u2014 phone away':h<15?'Bus home \u2014 phone in backpack':h<16?'Homework first':h<17?'Outside hour':h<18?'House mission':h<20?'Show Dad + mini-build':'Phone down + bedtime';$('nowBlock').innerHTML='<b>Right now in Fresno ('+t+'):</b> '+blk;}
+var deferredPrompt=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredPrompt=e;var m=$('installMsg');if(m)m.innerHTML='<b>\u2705 Your phone is ready to add this app!</b> Tap the big button above, then tap <b>Add</b> (or <b>Install</b>).';});
+function doInstall(){if(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches){alert('This app is already on your home screen \u2014 you opened it like an app. Nice!');return}if(deferredPrompt){deferredPrompt.prompt();deferredPrompt.userChoice.then(function(c){if(c.outcome==='accepted'){var m=$('installMsg');if(m)m.innerHTML='\u2705 Added! Look for the De\u2019Andre\u2019s Day icon on your home screen.'}else{showSteps()}deferredPrompt=null;});return}showSteps();}
+function showSteps(){var s=$('installSteps');if(s)s.classList.remove('hidden');var m=$('installMsg');if(m)m.innerHTML='<b>Chrome did not pop up the install box.</b> Follow the 4 steps below \u2014 they take 10 seconds.';var m2=$('installMsg2');if(m2)m2.innerHTML='<b>Chrome did not pop up the install box.</b> Follow the 4 steps above \u2014 they take 10 seconds.';var el=$('installSteps');if(el)el.scrollIntoView({behavior:'smooth',block:'center'});}
+function renderAll(){renderChecks('godList',GOD);renderChecks('roomList',ROOM);renderChecks('bathList',BATH);var g=GOD.filter(function(x){return S.checks[x[0]]}).length;$('godCount').textContent='God First: '+g+' of 4 done'+(g===4?' \u2014 complete!':' \u2014 start with the Verse, before anything else.');var h=ROOM.concat(BATH).filter(function(x){return S.checks[x[0]]}).length;$('hygCount').textContent='Morning progress: '+h+' of 11 done'+(h===11?' \u2014 room ready!':' \u2014 start with your bed.');renderPlan();renderHouse();renderTools();renderInterests();renderTests();renderLAM();renderFamily();renderStrikes();renderCustom();renderLog();renderDash();}
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
+restoreFields();renderAll();tick();setInterval(tick,30000);
+</script>
+</body>
+</html>
