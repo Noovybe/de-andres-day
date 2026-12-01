@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Cartoon De'Andre in his navy Wawona Lancers baseball jersey number 7">
+  <rect width="512" height="512" rx="96" fill="#16264d"/>
+  <rect x="14" y="14" width="484" height="484" rx="86" fill="none" stroke="#f5b301" stroke-width="10"/>
+  <!-- face -->
+  <circle cx="256" cy="268" r="118" fill="#c68e5f"/>
+  <!-- curly hair tufts -->
+  <circle cx="168" cy="196" r="26" fill="#1c1a17"/>
+  <circle cx="208" cy="176" r="26" fill="#1c1a17"/>
+  <circle cx="304" cy="176" r="26" fill="#1c1a17"/>
+  <circle cx="344" cy="196" r="26" fill="#1c1a17"/>
+  <!-- cap -->
+  <path d="M116 210 A140 120 0 0 1 396 210 Z" fill="#0e1a36"/>
+  <ellipse cx="256" cy="212" rx="156" ry="26" fill="#f5b301"/>
+  <circle cx="256" cy="150" r="12" fill="#f5b301"/>
+  <!-- eyes -->
+  <circle cx="212" cy="258" r="14" fill="#1c1a17"/>
+  <circle cx="300" cy="258" r="14" fill="#1c1a17"/>
+  <circle cx="216" cy="254" r="5" fill="#ffffff"/>
+  <circle cx="304" cy="254" r="5" fill="#ffffff"/>
+  <!-- brown birthmark on his right cheek (viewer's left) -->
+  <circle cx="186" cy="300" r="10" fill="#6b4423"/>
+  <!-- smile -->
+  <path d="M214 316 Q256 348 298 316" stroke="#1c1a17" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <!-- navy jersey -->
+  <path d="M118 512 L118 428 Q118 392 156 386 L356 386 Q394 392 394 428 L394 512 Z" fill="#16264d" stroke="#f5b301" stroke-width="6"/>
+  <!-- number 7 -->
+  <text x="256" y="492" font-family="Arial, sans-serif" font-size="92" font-weight="900" fill="#f5b301" text-anchor="middle">7</text>
+  <!-- baseball -->
+  <circle cx="408" cy="420" r="44" fill="#ffffff"/>
+  <path d="M384 392 Q404 420 384 448" stroke="#d23c3c" stroke-width="5" fill="none"/>
+  <path d="M432 392 Q412 420 432 448" stroke="#d23c3c" stroke-width="5" fill="none"/>
+</svg>
