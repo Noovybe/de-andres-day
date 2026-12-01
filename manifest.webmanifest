@@ -1,0 +1,20 @@
+{
+  "name": "De'Andre's Day",
+  "short_name": "De'Andre's Day",
+  "description": "De'Andre's School Week schedule, checklists, learning tracker and Send-to-Dad summary. God first, always.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6fb",
+  "theme_color": "#16264d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
